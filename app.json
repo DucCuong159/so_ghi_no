@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Sổ Ghi Nợ",
+    "slug": "so-ghi-no",
+    "scheme": "soghino",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.soghino.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-sqlite",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "color": "#0F766E"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cho phép chọn ảnh hóa đơn và ảnh QR chuyển khoản.",
+          "cameraPermission": "Cho phép chụp ảnh hóa đơn bán chịu và biên lai chuyển khoản."
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Cho phép chọn nhanh tên và số điện thoại khách hàng từ danh bạ."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Cho phép lưu ảnh hóa đơn vào thư viện ảnh trên máy.",
+          "savePhotosPermission": "Cho phép lưu ảnh hóa đơn vào thư viện ảnh trên máy."
+        }
+      ]
+    ]
+  }
+}
